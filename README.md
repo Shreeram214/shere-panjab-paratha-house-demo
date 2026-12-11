@@ -1,5 +1,7 @@
 # New Shere Panjab Paratha House — Sample Homepage
 
+**Live demo:** https://shere-panjab-demo.pages.dev
+
 A responsive, single-page sample website for **New Shere Panjab Paratha House**, a pure-veg Punjabi paratha house at Mahalaxmi Chowk, Vishrambhag, Sangli.
 
 Plain HTML, CSS and vanilla JavaScript: no build step. Open `index.html` or serve the folder (`python -m http.server`).
